@@ -1,0 +1,15 @@
+Falcon90 Wiki64 pure Q4 is built using Falcon LLM technology from the Technology Innovation Institute.
+
+Original model: Falcon-H1-Tiny-90M-Instruct, Technology Innovation Institute.
+Source revision: 578d134817c19bc48991ccff9a14709d664261cc.
+
+MODIFIED FILE: Falcon-H1-Tiny-90M-Instruct-PURE-Q4_0-WIKI64-local.gguf
+Student modification: pure Q4_0 importance-weighted quantization, including
+the shared embedding/output projection, using 64 WikiText-2 training chunks.
+This file differs from the publisher's BF16 and standard Q4_0 files.
+It is not an official TII quantization.
+
+SHA-256: 8a9537a1047bbc89165e4e247bdbaa806fbf90e7be25e58a4e17f3c9344eadac
+
+Use and redistribution are governed by the publisher's Falcon-LLM terms
+and Falcon Acceptable Use Policy, copied alongside this notice.
